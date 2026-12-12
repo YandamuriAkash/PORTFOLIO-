@@ -20,4 +20,4 @@ My personal corner on the web — built to showcase my work, coding journey, and
 
 ### 📬 Connect with Me
 - **GitHub:** [@YandamuriAkash](https://github.com/YandamuriAkash)
-- **Linkedin:** [@DivyaAkashYandamuri](www.linkedin.com/in/divya-akash-yandamuri-)
+- **Linkedin:** (www.linkedin.com/in/divya-akash-yandamuri-)
