@@ -1,0 +1,272 @@
+:root {
+        --bg: #0b1020;
+        --panel: #121a2e;
+        --panel2: #17223a;
+        --text: #edf2ff;
+        --muted: #a8b3cc;
+        --accent: #73e0c1;
+        --accent2: #8aa7ff;
+        --line: rgba(255, 255, 255, 0.1);
+      }
+      * {
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+      }
+      body {
+        margin: 0;
+        font-family:
+          Inter,
+          Segoe UI,
+          Arial,
+          sans-serif;
+        background:
+          radial-gradient(circle at 80% 0%, #1b2b4d 0, transparent 35%),
+          var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+      }
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+      .wrap {
+        width: min(1100px, 90%);
+        margin: auto;
+      }
+      header {
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        background: rgba(11, 16, 32, 0.82);
+        backdrop-filter: blur(14px);
+        border-bottom: 1px solid var(--line);
+      }
+      nav {
+        height: 72px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+      .brand {
+        font-weight: 800;
+        letter-spacing: 0.4px;
+      }
+      .brand span {
+        color: var(--accent);
+      }
+      .navlinks {
+        display: flex;
+        gap: 25px;
+        color: var(--muted);
+        font-size: 0.94rem;
+      }
+      .navlinks a:hover {
+        color: var(--accent);
+      }
+      .menu {
+        display: none;
+        background: none;
+        color: var(--text);
+        border: 1px solid var(--line);
+        padding: 8px 12px;
+        border-radius: 9px;
+      }
+      .hero {
+        min-height: 84vh;
+        display: grid;
+        grid-template-columns: 1.35fr 0.65fr;
+        gap: 45px;
+        align-items: center;
+        padding: 70px 0;
+      }
+      .eyebrow {
+        color: var(--accent);
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+        font-size: 0.78rem;
+      }
+      h1 {
+        font-size: clamp(2.7rem, 6vw, 5rem);
+        line-height: 1.06;
+        margin: 16px 0;
+      }
+      h1 span {
+        color: var(--accent);
+      }
+      .lead {
+        font-size: 1.12rem;
+        color: var(--muted);
+        max-width: 650px;
+      }
+      .actions {
+        display: flex;
+        gap: 13px;
+        flex-wrap: wrap;
+        margin-top: 30px;
+      }
+      .btn {
+        padding: 12px 19px;
+        border-radius: 11px;
+        font-weight: 700;
+        border: 1px solid var(--line);
+        display: inline-block;
+        transition: 0.2s;
+      }
+      .primary {
+        background: var(--accent);
+        color: #08131b;
+        border-color: var(--accent);
+      }
+      .btn:hover {
+        transform: translateY(-3px);
+      }
+      .profile-card {
+        background: linear-gradient(145deg, #1b2945, #10182b);
+        border: 1px solid var(--line);
+        border-radius: 25px;
+        padding: 28px;
+        box-shadow: 0 25px 70px #0005;
+      }
+      .avatar {
+        width: 190px;
+        height: 190px;
+        border-radius: 50%;
+        overflow: hidden;
+        margin: 0 auto 22px;
+      }
+      .avatar img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        border-radius: 50%;
+      }
+      .mini {
+        display: flex;
+        justify-content: space-between;
+        padding: 11px 0;
+        border-bottom: 1px solid var(--line);
+        color: var(--muted);
+      }
+      .mini strong {
+        color: var(--text);
+      }
+      section {
+        padding: 78px 0;
+      }
+      .section-head {
+        margin-bottom: 30px;
+      }
+      .section-head h2 {
+        font-size: 2rem;
+        margin: 5px 0;
+      }
+      .section-head p {
+        color: var(--muted);
+        margin: 0;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+      }
+      .card {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 24px;
+      }
+      .card h3 {
+        margin: 8px 0;
+      }
+      .card p {
+        color: var(--muted);
+        margin-bottom: 0;
+      }
+      .skills {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      .chip {
+        padding: 9px 13px;
+        background: var(--panel2);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        color: #dce6ff;
+        font-size: 0.92rem;
+      }
+      .project-top {
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+        align-items: center;
+      }
+      .tag {
+        font-size: 0.75rem;
+        color: var(--accent);
+        background: #73e0c11a;
+        padding: 5px 9px;
+        border-radius: 20px;
+      }
+      .project-links {
+        display: flex;
+        gap: 16px;
+        margin-top: 17px;
+        color: var(--accent);
+        font-weight: 700;
+        font-size: 0.9rem;
+      }
+      .timeline {
+        border-left: 2px solid #344563;
+        padding-left: 23px;
+      }
+      .timeline .card {
+        margin-bottom: 16px;
+      }
+      .contact {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+      }
+      .contact a {
+        color: var(--accent);
+        overflow-wrap: anywhere;
+      }
+      footer {
+        border-top: 1px solid var(--line);
+        padding: 25px 0;
+        color: var(--muted);
+        text-align: center;
+        font-size: 0.9rem;
+      }
+      @media (max-width: 760px) {
+        .hero {
+          grid-template-columns: 1fr;
+          padding: 55px 0;
+        }
+        .profile-card {
+          max-width: 430px;
+        }
+        .grid,
+        .contact {
+          grid-template-columns: 1fr;
+        }
+        .navlinks {
+          display: none;
+          position: absolute;
+          top: 72px;
+          left: 0;
+          right: 0;
+          background: #10182b;
+          padding: 20px 5%;
+          flex-direction: column;
+        }
+        .navlinks.show {
+          display: flex;
+        }
+        .menu {
+          display: block;
+        }
+      }
